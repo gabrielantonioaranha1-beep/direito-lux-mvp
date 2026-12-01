@@ -576,3 +576,5 @@ docs/api/generated/
 # Performance profiling files
 *.pprof
 *.trace
+# Subagentes licenciados (asv-digital/agents-advogados) - uso local apenas
+.claude/agents/
