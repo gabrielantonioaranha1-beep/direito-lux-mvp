@@ -578,3 +578,4 @@ docs/api/generated/
 *.trace
 # Subagentes licenciados (asv-digital/agents-advogados) - uso local apenas
 .claude/agents/
+.claude/skills/roteador-juridico/
